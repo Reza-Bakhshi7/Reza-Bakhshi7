@@ -22,6 +22,6 @@ GIS analysis of public transport and shared mobility accessibility, using walkin
 
 ## Core tools
 
-Python · QGIS · GeoPandas · Shapely · SQL · PostgreSQL/PostGIS · OpenStreetMap
+QGIS · OpenStreetMap · SQL · PostgreSQL/PostGIS · GeoPandas · Shapely · Python
 
 [LinkedIn](https://www.linkedin.com/in/m-rezabakhshi)
